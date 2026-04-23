@@ -1,0 +1,85 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  color: white;
+}
+
+h1 {
+  text-align: center;
+  padding: 20px;
+}
+
+.board {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  padding: 20px;
+}
+
+.column {
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(10px);
+  width: 300px;
+  border-radius: 15px;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header with icon */
+.header {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.icon {
+  font-size: 40px;
+}
+
+/* Task list */
+.task-list {
+  min-height: 220px;
+  padding: 10px;
+}
+
+/* Task card */
+.task {
+  background: white;
+  color: black;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  cursor: grab;
+}
+
+/* Input */
+.task-input {
+  display: flex;
+  gap: 5px;
+}
+
+.task-input input {
+  flex: 1;
+  padding: 8px;
+  border-radius: 5px;
+  border: none;
+}
+
+.task-input button {
+  padding: 8px;
+  border: none;
+  background: #00c9a7;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.task-input button:hover {
+  background: #00a187;
+}
+
+/* Drag highlight */
+.column.drag-over {
+  background: rgba(255,255,255,0.2);
+}
